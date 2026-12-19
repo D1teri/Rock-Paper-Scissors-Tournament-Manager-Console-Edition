@@ -1,0 +1,41 @@
+{
+    "players": [
+        {
+            "name": "Spider Man",
+            "score": 8,
+            "games_won": 0,
+            "games_played": 2
+        },
+        {
+            "name": "Dima",
+            "score": 22,
+            "games_won": 2,
+            "games_played": 4
+        },
+        {
+            "name": "Iron Man",
+            "score": 5,
+            "games_won": 0,
+            "games_played": 1
+        },
+        {
+            "name": "Thor",
+            "score": 2,
+            "games_won": 0,
+            "games_played": 1
+        },
+        {
+            "name": "Dr.Doom",
+            "score": 12,
+            "games_won": 2,
+            "games_played": 2
+        }
+    ],
+    "queue": [
+        "Iron Man",
+        "Thor",
+        "Dima",
+        "Spider Man"
+    ],
+    "player1": "Dr.Doom"
+}
